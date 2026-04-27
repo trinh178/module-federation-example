@@ -6,5 +6,9 @@
     "webpack": "^5.106.2",
     "webpack-cli": "^7.0.2",
     "webpack-dev-server": "^5.2.3"
+  },
+  "dependencies": {
+    "@trinh178/web-core": "^4.0.0",
+    "@trinh178/web-core__app": "^1.0.0"
   }
 }

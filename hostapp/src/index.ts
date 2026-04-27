@@ -1,4 +1,4 @@
-import("mathApp/math").then((math) => {
-  const result = math.sum(10, 5);
+import("@trinh178/web-core/app").then((math) => {
+  const result = math.sub(10, 5);
   document.body.innerHTML = `Result: ${result}`;
 });

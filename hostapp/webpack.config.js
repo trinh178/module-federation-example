@@ -23,7 +23,7 @@ module.exports = {
     new ModuleFederationPlugin({
       name: "hostApp",
       remotes: {
-        mathApp: "mathApp@http://localhost:3001/remoteEntry.js",
+        "@web-core": "web_core@http://localhost:3001/remoteEntry.js",
       },
     }),
     new HtmlWebpackPlugin({
